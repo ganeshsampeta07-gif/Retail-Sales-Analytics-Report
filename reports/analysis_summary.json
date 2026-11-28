@@ -1,0 +1,384 @@
+{
+  "currency": "GBP",
+  "source": "https://archive.ics.uci.edu/dataset/352/online+retail",
+  "source_doi": "https://doi.org/10.24432/C5BW33",
+  "date_start": "2010-12-01",
+  "date_end": "2011-12-09",
+  "raw_rows": 541909,
+  "clean_rows": 524878,
+  "unique_products": 3922,
+  "unique_customers": 4338,
+  "unique_countries": 38,
+  "total_revenue": 10642110.804,
+  "total_quantity": 5572420,
+  "total_orders": 19960,
+  "average_order_value": 533.1718839679359,
+  "median_order_value": 303.3,
+  "repeat_customer_count": 2845,
+  "repeat_customer_share": 0.6558321807284463,
+  "top_customer_10pct_revenue_share": 0.6145208192064806,
+  "top_country": "United Kingdom",
+  "top_country_revenue": 9001744.094,
+  "top_country_share": 0.8458607751590557,
+  "monthly_revenue": {
+    "2010-12": 821452.73,
+    "2011-01": 689811.61,
+    "2011-02": 522545.56,
+    "2011-03": 716215.26,
+    "2011-04": 536968.491,
+    "2011-05": 769296.61,
+    "2011-06": 760547.01,
+    "2011-07": 718076.121,
+    "2011-08": 757841.38,
+    "2011-09": 1056435.192,
+    "2011-10": 1151263.73,
+    "2011-11": 1503866.78,
+    "2011-12": 637790.33
+  },
+  "monthly_orders": {
+    "2010-12": 1559,
+    "2011-01": 1086,
+    "2011-02": 1100,
+    "2011-03": 1454,
+    "2011-04": 1246,
+    "2011-05": 1681,
+    "2011-06": 1533,
+    "2011-07": 1475,
+    "2011-08": 1361,
+    "2011-09": 1837,
+    "2011-10": 2040,
+    "2011-11": 2769,
+    "2011-12": 819
+  },
+  "category_revenue": {
+    "Other / Unclassified": 4387676.143,
+    "Home & Kitchen": 1620297.29,
+    "Gifts & Decor": 1139230.15,
+    "Accessories": 1079420.7,
+    "Seasonal & Party": 832292.8,
+    "Lighting": 617672.92,
+    "Services & Charges": 385638.701,
+    "Stationery & Paper": 377092.63,
+    "Toys & Leisure": 202789.47
+  },
+  "product_revenue_top10": [
+    {
+      "product_id": "22423",
+      "product_name": "REGENCY CAKESTAND 3 TIER",
+      "revenue": 174156.54
+    },
+    {
+      "product_id": "23843",
+      "product_name": "PAPER CRAFT , LITTLE BIRDIE",
+      "revenue": 168469.6
+    },
+    {
+      "product_id": "85123A",
+      "product_name": "WHITE HANGING HEART T-LIGHT HOLDER",
+      "revenue": 104284.24
+    },
+    {
+      "product_id": "47566",
+      "product_name": "PARTY BUNTING",
+      "revenue": 99445.23
+    },
+    {
+      "product_id": "85099B",
+      "product_name": "JUMBO BAG RED RETROSPOT",
+      "revenue": 94159.81
+    },
+    {
+      "product_id": "23166",
+      "product_name": "MEDIUM CERAMIC TOP STORAGE JAR",
+      "revenue": 81700.92000000001
+    },
+    {
+      "product_id": "23084",
+      "product_name": "RABBIT NIGHT LIGHT",
+      "revenue": 66870.03
+    },
+    {
+      "product_id": "22086",
+      "product_name": "PAPER CHAIN KIT 50'S CHRISTMAS",
+      "revenue": 64875.590000000004
+    },
+    {
+      "product_id": "84879",
+      "product_name": "ASSORTED COLOUR BIRD ORNAMENT",
+      "revenue": 58927.62
+    },
+    {
+      "product_id": "79321",
+      "product_name": "CHILLI LIGHTS",
+      "revenue": 54096.36
+    }
+  ],
+  "country_revenue_top10": {
+    "United Kingdom": 9001744.094,
+    "Netherlands": 285446.34,
+    "EIRE": 283140.52,
+    "Germany": 228678.4,
+    "France": 209625.37,
+    "Australia": 138453.81,
+    "Spain": 61558.56,
+    "Switzerland": 57067.6,
+    "Belgium": 41196.34,
+    "Sweden": 38367.83
+  },
+  "country_revenue_low10plus": {
+    "country": "Poland",
+    "revenue": 7334.65,
+    "orders": 19
+  },
+  "customer_orders_distribution": {
+    "1": 1493,
+    "2": 835,
+    "3": 508,
+    "4": 388,
+    "5": 242,
+    "6": 172,
+    "7": 143,
+    "8": 98,
+    "9": 68,
+    "10": 54,
+    "11": 52,
+    "12": 45,
+    "13": 30,
+    "14": 20,
+    "15": 28,
+    "16": 11,
+    "17": 18,
+    "18": 14,
+    "19": 12,
+    "20": 12,
+    "21": 11,
+    "22": 5,
+    "23": 5,
+    "24": 3,
+    "25": 8,
+    "26": 7,
+    "27": 3,
+    "28": 6,
+    "29": 1,
+    "30": 4,
+    "31": 3,
+    "32": 3,
+    "33": 2,
+    "34": 3,
+    "35": 1,
+    "37": 3,
+    "38": 2,
+    "39": 2,
+    "41": 1,
+    "44": 1,
+    "45": 1,
+    "46": 1,
+    "47": 2,
+    "48": 1,
+    "50": 1,
+    "51": 1,
+    "55": 2,
+    "57": 1,
+    "60": 1,
+    "62": 1,
+    "63": 1,
+    "73": 1,
+    "86": 1,
+    "91": 1,
+    "93": 1,
+    "97": 1,
+    "124": 1,
+    "201": 1,
+    "209": 1
+  },
+  "statistics": {
+    "line_revenue": {
+      "mean": 20.27539886221179,
+      "median": 9.92,
+      "mode": 15.0,
+      "minimum": 0.001,
+      "maximum": 168469.6,
+      "standard_deviation": 271.69356629922254
+    },
+    "order_revenue": {
+      "mean": 533.1718839679359,
+      "median": 303.3,
+      "mode": 15.0,
+      "minimum": 0.38,
+      "maximum": 168469.6,
+      "standard_deviation": 1780.4122875453997
+    },
+    "quantity": {
+      "mean": 10.616600429052085,
+      "median": 4.0,
+      "mode": 1.0,
+      "minimum": 1,
+      "maximum": 80995,
+      "standard_deviation": 156.2800307234939
+    }
+  },
+  "correlations": {
+    "quantity": {
+      "quantity": 1.0,
+      "unit_price": -0.0037884185655402353,
+      "revenue": 0.9074018676033889
+    },
+    "unit_price": {
+      "quantity": -0.0037884185655402353,
+      "unit_price": 1.0,
+      "revenue": 0.13738104867793147
+    },
+    "revenue": {
+      "quantity": 0.9074018676033889,
+      "unit_price": 0.13738104867793147,
+      "revenue": 1.0
+    }
+  },
+  "cleaning": {
+    "raw_rows": 541909,
+    "source_dimensions": [
+      541909,
+      8
+    ],
+    "source_columns": [
+      {
+        "name": "InvoiceNo",
+        "data_type": "str"
+      },
+      {
+        "name": "StockCode",
+        "data_type": "str"
+      },
+      {
+        "name": "Description",
+        "data_type": "str"
+      },
+      {
+        "name": "Quantity",
+        "data_type": "int64"
+      },
+      {
+        "name": "InvoiceDate",
+        "data_type": "str"
+      },
+      {
+        "name": "UnitPrice",
+        "data_type": "float64"
+      },
+      {
+        "name": "CustomerID",
+        "data_type": "float64"
+      },
+      {
+        "name": "Country",
+        "data_type": "str"
+      }
+    ],
+    "exact_duplicates_removed": 5268,
+    "invalid_returns_or_sales_lines_removed": 11763,
+    "clean_rows": 524878,
+    "missing_values_before_cleaning": {
+      "order_id": 0,
+      "product_id": 0,
+      "product_name": 1454,
+      "quantity": 0,
+      "order_date": 0,
+      "unit_price": 0,
+      "customer_id": 135080,
+      "country": 0
+    },
+    "missing_customer_ids_retained": 132186,
+    "missing_product_names_filled": 1454,
+    "excluded_criteria": "Unparseable dates, non-positive/missing quantity or unit price, cancellation invoices (InvoiceNo starts with C), and missing product IDs."
+  },
+  "findings": [
+    {
+      "title": "Overall sales scale",
+      "metric": "£10,642,110.80 net positive-line revenue across 19,960 orders.",
+      "what": "The cleaned dataset records 5,572,420 units and 10,642,110.80 GBP in sales.",
+      "why": "This establishes the measured baseline for planning and comparison.",
+      "impact": "Use the same date range and return-exclusion rules when comparing future periods."
+    },
+    {
+      "title": "Average order value",
+      "metric": "£533.17 average; median £303.30.",
+      "what": "The mean and median differ, indicating that order sizes are not evenly distributed.",
+      "why": "A few large baskets can pull the average away from the typical order.",
+      "impact": "Track both median and average order value when evaluating promotions."
+    },
+    {
+      "title": "Monthly peak",
+      "metric": "2011-11 generated £1,503,866.78 (14.1% of observed revenue).",
+      "what": "This was the strongest observed month by revenue.",
+      "why": "Seasonality or campaign effects may influence demand; this dataset alone cannot separate causes.",
+      "impact": "Review stock and campaign calendars ahead of comparable peak periods."
+    },
+    {
+      "title": "Monthly low",
+      "metric": "2011-02 generated £522,545.56.",
+      "what": "This was the lowest observed month by revenue.",
+      "why": "It highlights a period to investigate for seasonality, incomplete coverage, or operational issues.",
+      "impact": "Compare like-for-like calendar periods before making staffing or inventory changes."
+    },
+    {
+      "title": "Leading inferred product group",
+      "metric": "Other / Unclassified: £4,387,676.14 (41.2% of revenue).",
+      "what": "This category is based on transparent product-description keyword rules, not a source-provided field.",
+      "why": "A directional grouping can help organize a broad catalog for initial review.",
+      "impact": "Validate and refine these provisional groups with the retailer's product master before operational use."
+    },
+    {
+      "title": "Top product by revenue",
+      "metric": "REGENCY CAKESTAND 3 TIER (22423): £174,156.54.",
+      "what": "This product generated the highest recorded revenue.",
+      "why": "Leading items can merit closer attention to availability and margin.",
+      "impact": "Check margin, stock-outs, and supplier lead times; revenue alone is not profit."
+    },
+    {
+      "title": "Lowest-revenue product",
+      "metric": "PADS TO MATCH ALL CUSHIONS (PADS): < £0.01.",
+      "what": "This product generated the lowest positive revenue among products in the cleaned data.",
+      "why": "Low observed revenue may reflect low demand, a recent introduction, or limited availability.",
+      "impact": "Review lifecycle and inventory exposure before deciding to discount or discontinue."
+    },
+    {
+      "title": "Leading country market",
+      "metric": "United Kingdom: £9,001,744.09 (84.6% of revenue).",
+      "what": "The top country contributes the largest share of sales in this dataset.",
+      "why": "Geographic concentration can affect how sales and fulfillment risks are managed.",
+      "impact": "Compare service levels and customer acquisition opportunities across countries."
+    },
+    {
+      "title": "Lower-revenue established country",
+      "metric": "Poland: £7,334.65 across 19 orders (minimum 10 orders for this comparison).",
+      "what": "This is the lowest-revenue country among countries with at least 10 orders.",
+      "why": "The order threshold reduces the chance of treating a one-off transaction as a market benchmark.",
+      "impact": "Investigate delivery cost, assortment, and local demand before increasing spend."
+    },
+    {
+      "title": "Repeat customer activity",
+      "metric": "2,845 of 4,338 known customers (65.6%) placed at least two orders.",
+      "what": "This measures repeat ordering among customers with an ID in the source data.",
+      "why": "Repeat purchasing is a useful indicator of retention, but excludes anonymous sales.",
+      "impact": "Use customer-level retention metrics alongside the missing-ID caveat."
+    },
+    {
+      "title": "Customer revenue concentration",
+      "metric": "The top 10% of known customers by revenue generated 61.5% of revenue attached to known customer IDs.",
+      "what": "A subset of known customers accounts for a measurable portion of identified revenue.",
+      "why": "Concentration can create both loyalty opportunities and exposure to account churn.",
+      "impact": "Consider service and retention plans for high-value accounts while broadening the base."
+    },
+    {
+      "title": "Cleaning impact and data coverage",
+      "metric": "5,268 exact duplicates and 11,763 non-sale/invalid lines were removed; 132,186 valid sales lines lack customer IDs.",
+      "what": "Returns/cancellations and invalid values were excluded from sales KPIs; anonymous valid sales were retained.",
+      "why": "This separates sales performance from return flows without discarding valid turnover.",
+      "impact": "Improve customer-ID capture to make customer profiles more representative."
+    }
+  ],
+  "category_method": "Keyword-based product-description grouping; provisional, not source-provided.",
+  "geography_method": "Country-level comparison; the source has no region field.",
+  "product_ranking_method": "Product rankings exclude postage, manual, discount, and adjustment charges; these remain included in total sales.",
+  "product_ranking_excluded_lines": 2477
+}
